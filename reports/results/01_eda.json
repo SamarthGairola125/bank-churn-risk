@@ -1,0 +1,370 @@
+{
+  "quality": {
+    "rows": 10000,
+    "columns": 14,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "unique_customer_ids": 10000,
+    "constant_columns": [
+      "Year"
+    ],
+    "churners": 2037,
+    "churn_rate": 0.2037,
+    "zero_balance_share": 0.3617,
+    "germany_zero_balance_customers": 0
+  },
+  "split_check": {
+    "rows": {
+      "train": 6000.0,
+      "batch1_validation": 1500.0,
+      "batch2_test": 1500.0,
+      "batch3_monitoring": 1000.0
+    },
+    "churn_rate": {
+      "train": 0.2035,
+      "batch1_validation": 0.204,
+      "batch2_test": 0.204,
+      "batch3_monitoring": 0.204
+    },
+    "germany_share": {
+      "train": 0.25083333333333335,
+      "batch1_validation": 0.25066666666666665,
+      "batch2_test": 0.25066666666666665,
+      "batch3_monitoring": 0.252
+    },
+    "female_share": {
+      "train": 0.4543333333333333,
+      "batch1_validation": 0.45466666666666666,
+      "batch2_test": 0.4533333333333333,
+      "batch3_monitoring": 0.455
+    }
+  },
+  "segments": {
+    "Geography": [
+      {
+        "Geography": "France",
+        "n": 3009.0,
+        "churn_rate": 0.16151545363908276,
+        "ci_low": 0.14879914045282075,
+        "ci_high": 0.1750949534152406
+      },
+      {
+        "Geography": "Germany",
+        "n": 1505.0,
+        "churn_rate": 0.32425249169435216,
+        "ci_low": 0.30107635661559934,
+        "ci_high": 0.34832355388527764
+      },
+      {
+        "Geography": "Spain",
+        "n": 1486.0,
+        "churn_rate": 0.16621803499327054,
+        "ci_low": 0.14815522217789184,
+        "ci_high": 0.1860021808641497
+      }
+    ],
+    "Gender": [
+      {
+        "Gender": "Female",
+        "n": 2726.0,
+        "churn_rate": 0.2505502567865004,
+        "ci_low": 0.23464179450291936,
+        "ci_high": 0.26716080092972416
+      },
+      {
+        "Gender": "Male",
+        "n": 3274.0,
+        "churn_rate": 0.16432498472816126,
+        "ci_low": 0.15202606374910654,
+        "ci_high": 0.177410721725823
+      }
+    ],
+    "NumOfProducts": [
+      {
+        "NumOfProducts": "1",
+        "n": 3037.0,
+        "churn_rate": 0.27757655581165624,
+        "ci_low": 0.2619386109118084,
+        "ci_high": 0.29377649111784016
+      },
+      {
+        "NumOfProducts": "2",
+        "n": 2769.0,
+        "churn_rate": 0.07475622968580715,
+        "ci_low": 0.0655385083554161,
+        "ci_high": 0.08515224873651446
+      },
+      {
+        "NumOfProducts": "3",
+        "n": 155.0,
+        "churn_rate": 0.8516129032258064,
+        "ci_low": 0.7871757023073395,
+        "ci_high": 0.8990425176048246
+      },
+      {
+        "NumOfProducts": "4",
+        "n": 39.0,
+        "churn_rate": 1.0,
+        "ci_low": 0.9103301463997611,
+        "ci_high": 1.0
+      }
+    ],
+    "IsActiveMember": [
+      {
+        "IsActiveMember": "0",
+        "n": 2867.0,
+        "churn_rate": 0.27241018486222535,
+        "ci_low": 0.25642618546328416,
+        "ci_high": 0.2890032802376448
+      },
+      {
+        "IsActiveMember": "1",
+        "n": 3133.0,
+        "churn_rate": 0.14044047239067986,
+        "ci_low": 0.12871395451662548,
+        "ci_high": 0.15304767476041542
+      }
+    ],
+    "HasCrCard": [
+      {
+        "HasCrCard": "0",
+        "n": 1744.0,
+        "churn_rate": 0.21100917431192662,
+        "ci_low": 0.1925048336093116,
+        "ci_high": 0.23078386715167276
+      },
+      {
+        "HasCrCard": "1",
+        "n": 4256.0,
+        "churn_rate": 0.20042293233082706,
+        "ci_low": 0.18866843474029435,
+        "ci_high": 0.21271775764770431
+      }
+    ],
+    "AgeBand": [
+      {
+        "AgeBand": "18-30",
+        "n": 1164.0,
+        "churn_rate": 0.07302405498281787,
+        "ci_low": 0.059440485864202953,
+        "ci_high": 0.08941668791689888
+      },
+      {
+        "AgeBand": "31-40",
+        "n": 2662.0,
+        "churn_rate": 0.12283996994740796,
+        "ci_low": 0.11091076310648194,
+        "ci_high": 0.13585618658775347
+      },
+      {
+        "AgeBand": "41-50",
+        "n": 1409.0,
+        "churn_rate": 0.33782824698367636,
+        "ci_low": 0.31360244523737185,
+        "ci_high": 0.36293595793535477
+      },
+      {
+        "AgeBand": "51-60",
+        "n": 490.0,
+        "churn_rate": 0.536734693877551,
+        "ci_low": 0.4924678303255354,
+        "ci_high": 0.5804300381407905
+      },
+      {
+        "AgeBand": "61+",
+        "n": 275.0,
+        "churn_rate": 0.2545454545454545,
+        "ci_low": 0.20668599296670861,
+        "ci_high": 0.30916816939643943
+      }
+    ]
+  },
+  "age_activity": {
+    "18-30": {
+      "0": 0.0878,
+      "1": 0.0594
+    },
+    "31-40": {
+      "0": 0.1551,
+      "1": 0.0916
+    },
+    "41-50": {
+      "0": 0.4295,
+      "1": 0.2329
+    },
+    "51-60": {
+      "0": 0.8223,
+      "1": 0.3447
+    },
+    "61+": {
+      "0": 0.8627,
+      "1": 0.1161
+    }
+  },
+  "zero_balance_by_country": [
+    {
+      "Geography": "France",
+      "ZeroBalance": "Positive balance",
+      "mean": 0.1801,
+      "size": 1538
+    },
+    {
+      "Geography": "France",
+      "ZeroBalance": "Zero balance",
+      "mean": 0.1421,
+      "size": 1471
+    },
+    {
+      "Geography": "Germany",
+      "ZeroBalance": "Positive balance",
+      "mean": 0.3243,
+      "size": 1505
+    },
+    {
+      "Geography": "Spain",
+      "ZeroBalance": "Positive balance",
+      "mean": 0.1984,
+      "size": 771
+    },
+    {
+      "Geography": "Spain",
+      "ZeroBalance": "Zero balance",
+      "mean": 0.1315,
+      "size": 715
+    }
+  ],
+  "zero_balance_cmh": {
+    "pooled_odds_ratio_zero_vs_positive": 0.7033275574934319,
+    "or_ci": [
+      0.5991588427326647,
+      0.8256068639053543
+    ],
+    "cmh_p_value": 1.5913402409917232e-05,
+    "homogeneity_p_value": 0.2291960892434841
+  },
+  "zero_balance_odds_ratios": {
+    "raw": {
+      "odds_ratio": 0.5076310573795821,
+      "ci_low": 0.4403304419927347,
+      "ci_high": 0.5852179768678459,
+      "p_value": 9.360291919106113e-21
+    },
+    "+ country": {
+      "odds_ratio": 0.703299885599923,
+      "ci_low": 0.5991291970083656,
+      "ci_high": 0.8255827483532876,
+      "p_value": 1.68239921055886e-05
+    },
+    "+ country + products": {
+      "odds_ratio": 1.4031941243125308,
+      "ci_low": 1.1650350530124163,
+      "ci_high": 1.69003820564378,
+      "p_value": 0.00035756682608347536
+    },
+    "+ all main effects": {
+      "odds_ratio": 1.218389886742476,
+      "ci_low": 0.9985772323119368,
+      "ci_high": 1.4865889868923243,
+      "p_value": 0.05166220771070011
+    }
+  },
+  "salary_quintile_churn": {
+    "Q1 low": 0.2,
+    "Q2": 0.2,
+    "Q3": 0.1858,
+    "Q4": 0.21,
+    "Q5 high": 0.2217
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "Germany churns more than France and Spain",
+      "test": "chi-square / Cramer's V",
+      "p_value": 5.348552477433901e-40,
+      "effect_size": 0.1736150701604259,
+      "p_holm": 4.278841981947121e-39,
+      "verdict": "Supported"
+    },
+    {
+      "id": "H2",
+      "hypothesis": "Women churn more than men",
+      "test": "chi-square / Cramer's V",
+      "p_value": 1.9050101164263723e-16,
+      "effect_size": 0.1062219191429419,
+      "p_holm": 7.620040465705489e-16,
+      "verdict": "Supported"
+    },
+    {
+      "id": "H3",
+      "hypothesis": "Churn vs age is non-linear (peaks 51-60, falls after)",
+      "test": "chi-square / Cramer's V",
+      "p_value": 7.869702044417404e-156,
+      "effect_size": 0.3478685150168838,
+      "p_holm": 7.082731839975664e-155,
+      "verdict": "Supported"
+    },
+    {
+      "id": "H4",
+      "hypothesis": "2 products lowest churn; 3+ highest",
+      "test": "chi-square / Cramer's V",
+      "p_value": 1.6056851993832246e-203,
+      "effect_size": 0.39587438782089795,
+      "p_holm": 1.6056851993832247e-202,
+      "verdict": "Supported"
+    },
+    {
+      "id": "H5",
+      "hypothesis": "Inactive members churn more",
+      "test": "chi-square / Cramer's V",
+      "p_value": 1.1077860925486161e-36,
+      "effect_size": 0.16332078504270062,
+      "p_holm": 7.754502647840313e-36,
+      "verdict": "Supported"
+    },
+    {
+      "id": "H6",
+      "hypothesis": "Zero balance -> HIGHER churn (dormancy belief)",
+      "test": "chi-square / Cramer's V",
+      "p_value": 4.573655247896777e-21,
+      "effect_size": 0.12159294164338132,
+      "p_holm": 2.2868276239483884e-20,
+      "verdict": "Rejected (opposite direction)"
+    },
+    {
+      "id": "H7",
+      "hypothesis": "Credit-card ownership has no association",
+      "test": "chi-square / Cramer's V",
+      "p_value": 0.37371992408951427,
+      "effect_size": 0.011483744071377035,
+      "p_holm": 0.37371992408951427,
+      "verdict": "Supported (no significant association)"
+    },
+    {
+      "id": "H8",
+      "hypothesis": "Salary has no association",
+      "test": "Mann-Whitney U / rank-biserial",
+      "p_value": 0.1391417222672166,
+      "effect_size": 0.02738382964371655,
+      "p_holm": 0.2782834445344332,
+      "verdict": "Supported (no significant association)"
+    },
+    {
+      "id": "H9",
+      "hypothesis": "Age x activity interaction exists",
+      "test": "logit interaction (OR per year)",
+      "p_value": 1.131573174646678e-22,
+      "effect_size": 0.920450726608661,
+      "p_holm": 6.789439047880068e-22,
+      "verdict": "Supported"
+    },
+    {
+      "id": "H10",
+      "hypothesis": "Tenure has weak/no association",
+      "test": "Mann-Whitney U / rank-biserial",
+      "p_value": 0.011517489727401364,
+      "effect_size": 0.04655708610510867,
+      "p_holm": 0.03455246918220409,
+      "verdict": "Weak association (small effect)"
+    }
+  ]
+}

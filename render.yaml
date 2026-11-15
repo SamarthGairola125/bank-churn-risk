@@ -1,0 +1,16 @@
+# Render Blueprint for the live-scoring API (FastAPI). Deploy from YOUR Render account:
+#   Render dashboard -> New -> Blueprint -> pick this GitHub repo -> Apply.
+# The free plan sleeps after inactivity; the first request after a sleep takes ~30-60 s.
+services:
+  - type: web
+    name: churn-risk-api
+    runtime: docker
+    dockerfilePath: ./api/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      # Comma-separated list of sites allowed to call the API from a browser.
+      # Replace with your deployed web-app and Streamlit URLs (keep no trailing slash).
+      - key: CORS_ORIGINS
+        value: "https://YOUR-WEB-APP.netlify.app,https://YOUR-APP.streamlit.app"

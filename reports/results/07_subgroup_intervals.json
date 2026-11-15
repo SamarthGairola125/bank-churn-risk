@@ -1,0 +1,406 @@
+{
+  "partition": "batch2_test (reporting only)",
+  "threshold": 0.295,
+  "rows": [
+    {
+      "group": "Female",
+      "n": 680,
+      "metric": "recall",
+      "value": 0.631578947368421,
+      "ci_low": 0.5614876708259061,
+      "ci_high": 0.7000595238095237,
+      "small_group": false,
+      "attribute": "Gender"
+    },
+    {
+      "group": "Female",
+      "n": 680,
+      "metric": "false_alarm_rate",
+      "value": 0.14734774066797643,
+      "ci_low": 0.11708205755110745,
+      "ci_high": 0.17857501434308665,
+      "small_group": false,
+      "attribute": "Gender"
+    },
+    {
+      "group": "Female",
+      "n": 680,
+      "metric": "precision",
+      "value": 0.5901639344262295,
+      "ci_low": 0.5188672942605527,
+      "ci_high": 0.6598243928009785,
+      "small_group": false,
+      "attribute": "Gender"
+    },
+    {
+      "group": "Female",
+      "n": 680,
+      "metric": "churn_rate",
+      "value": 0.2514705882352941,
+      "ci_low": 0.21911764705882353,
+      "ci_high": 0.2823529411764706,
+      "small_group": false,
+      "attribute": "Gender"
+    },
+    {
+      "group": "Male",
+      "n": 820,
+      "metric": "recall",
+      "value": 0.6370370370370371,
+      "ci_low": 0.5547016699845166,
+      "ci_high": 0.7152329378219279,
+      "small_group": false,
+      "attribute": "Gender"
+    },
+    {
+      "group": "Male",
+      "n": 820,
+      "metric": "false_alarm_rate",
+      "value": 0.07007299270072993,
+      "ci_low": 0.051871332904857674,
+      "ci_high": 0.08931249235235295,
+      "small_group": false,
+      "attribute": "Gender"
+    },
+    {
+      "group": "Male",
+      "n": 820,
+      "metric": "precision",
+      "value": 0.6417910447761194,
+      "ci_low": 0.5615384615384615,
+      "ci_high": 0.7205967852257181,
+      "small_group": false,
+      "attribute": "Gender"
+    },
+    {
+      "group": "Male",
+      "n": 820,
+      "metric": "churn_rate",
+      "value": 0.16463414634146342,
+      "ci_low": 0.13902439024390245,
+      "ci_high": 0.1902439024390244,
+      "small_group": false,
+      "attribute": "Gender"
+    },
+    {
+      "group": "France",
+      "n": 752,
+      "metric": "recall",
+      "value": 0.5702479338842975,
+      "ci_low": 0.47988524590163933,
+      "ci_high": 0.6571494708994708,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "France",
+      "n": 752,
+      "metric": "false_alarm_rate",
+      "value": 0.06339144215530904,
+      "ci_low": 0.044440928270042195,
+      "ci_high": 0.08116883116883117,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "France",
+      "n": 752,
+      "metric": "precision",
+      "value": 0.6330275229357798,
+      "ci_low": 0.5436893203883495,
+      "ci_high": 0.727292663476874,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "France",
+      "n": 752,
+      "metric": "churn_rate",
+      "value": 0.16090425531914893,
+      "ci_low": 0.1356382978723404,
+      "ci_high": 0.18617021276595744,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "Germany",
+      "n": 376,
+      "metric": "recall",
+      "value": 0.7459016393442623,
+      "ci_low": 0.6693548387096774,
+      "ci_high": 0.8214354928017719,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "Germany",
+      "n": 376,
+      "metric": "false_alarm_rate",
+      "value": 0.20866141732283464,
+      "ci_low": 0.1619269949066214,
+      "ci_high": 0.25868725868725867,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "Germany",
+      "n": 376,
+      "metric": "precision",
+      "value": 0.6319444444444444,
+      "ci_low": 0.55,
+      "ci_high": 0.7051369863013699,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "Germany",
+      "n": 376,
+      "metric": "churn_rate",
+      "value": 0.324468085106383,
+      "ci_low": 0.2765957446808511,
+      "ci_high": 0.3723404255319149,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "Spain",
+      "n": 372,
+      "metric": "recall",
+      "value": 0.5396825396825397,
+      "ci_low": 0.4126750700280112,
+      "ci_high": 0.6666666666666666,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "Spain",
+      "n": 372,
+      "metric": "false_alarm_rate",
+      "value": 0.0970873786407767,
+      "ci_low": 0.06666666666666667,
+      "ci_high": 0.12987012987012986,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "Spain",
+      "n": 372,
+      "metric": "precision",
+      "value": 0.53125,
+      "ci_low": 0.41501109877913434,
+      "ci_high": 0.6515316205533597,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "Spain",
+      "n": 372,
+      "metric": "churn_rate",
+      "value": 0.1693548387096774,
+      "ci_low": 0.13434139784946236,
+      "ci_high": 0.20967741935483872,
+      "small_group": false,
+      "attribute": "Geography"
+    },
+    {
+      "group": "18-30",
+      "n": 287,
+      "metric": "recall",
+      "value": 0.28,
+      "ci_low": 0.1111111111111111,
+      "ci_high": 0.46166666666666656,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "18-30",
+      "n": 287,
+      "metric": "false_alarm_rate",
+      "value": 0.007633587786259542,
+      "ci_low": 0.0,
+      "ci_high": 0.019305019305019305,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "18-30",
+      "n": 287,
+      "metric": "precision",
+      "value": 0.7777777777777778,
+      "ci_low": 0.4542929292929293,
+      "ci_high": 1.0,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "18-30",
+      "n": 287,
+      "metric": "churn_rate",
+      "value": 0.08710801393728224,
+      "ci_low": 0.05574912891986063,
+      "ci_high": 0.12195121951219512,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "31-40",
+      "n": 692,
+      "metric": "recall",
+      "value": 0.3522727272727273,
+      "ci_low": 0.24742268041237114,
+      "ci_high": 0.45978901996370236,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "31-40",
+      "n": 692,
+      "metric": "false_alarm_rate",
+      "value": 0.052980132450331126,
+      "ci_low": 0.035057766128260476,
+      "ci_high": 0.07228257322346414,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "31-40",
+      "n": 692,
+      "metric": "precision",
+      "value": 0.49206349206349204,
+      "ci_low": 0.365301724137931,
+      "ci_high": 0.6190476190476191,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "31-40",
+      "n": 692,
+      "metric": "churn_rate",
+      "value": 0.12716763005780346,
+      "ci_low": 0.10260115606936417,
+      "ci_high": 0.15173410404624277,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "41-50",
+      "n": 331,
+      "metric": "recall",
+      "value": 0.7522935779816514,
+      "ci_low": 0.6724034482758621,
+      "ci_high": 0.8349539585627064,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "41-50",
+      "n": 331,
+      "metric": "false_alarm_rate",
+      "value": 0.2882882882882883,
+      "ci_low": 0.22509978553556537,
+      "ci_high": 0.3488447273456295,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "41-50",
+      "n": 331,
+      "metric": "precision",
+      "value": 0.5616438356164384,
+      "ci_low": 0.48342658141128114,
+      "ci_high": 0.6463688242651657,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "41-50",
+      "n": 331,
+      "metric": "churn_rate",
+      "value": 0.3293051359516616,
+      "ci_low": 0.27794561933534745,
+      "ci_high": 0.3806646525679758,
+      "small_group": false,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "51-60",
+      "n": 113,
+      "metric": "recall",
+      "value": 0.9,
+      "ci_low": 0.8196664389799636,
+      "ci_high": 0.9600131578947368,
+      "small_group": true,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "51-60",
+      "n": 113,
+      "metric": "false_alarm_rate",
+      "value": 0.3953488372093023,
+      "ci_low": 0.2558139534883721,
+      "ci_high": 0.5490696278511404,
+      "small_group": true,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "51-60",
+      "n": 113,
+      "metric": "precision",
+      "value": 0.7875,
+      "ci_low": 0.6951050135501354,
+      "ci_high": 0.8690476190476191,
+      "small_group": true,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "51-60",
+      "n": 113,
+      "metric": "churn_rate",
+      "value": 0.6194690265486725,
+      "ci_low": 0.5309734513274337,
+      "ci_high": 0.7081858407079644,
+      "small_group": true,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "61+",
+      "n": 77,
+      "metric": "recall",
+      "value": 0.7857142857142857,
+      "ci_low": 0.5555555555555556,
+      "ci_high": 1.0,
+      "small_group": true,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "61+",
+      "n": 77,
+      "metric": "false_alarm_rate",
+      "value": 0.12698412698412698,
+      "ci_low": 0.05,
+      "ci_high": 0.21214605067064082,
+      "small_group": true,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "61+",
+      "n": 77,
+      "metric": "precision",
+      "value": 0.5789473684210527,
+      "ci_low": 0.35,
+      "ci_high": 0.8,
+      "small_group": true,
+      "attribute": "AgeBand"
+    },
+    {
+      "group": "61+",
+      "n": 77,
+      "metric": "churn_rate",
+      "value": 0.18181818181818182,
+      "ci_low": 0.1038961038961039,
+      "ci_high": 0.2727272727272727,
+      "small_group": true,
+      "attribute": "AgeBand"
+    }
+  ]
+}

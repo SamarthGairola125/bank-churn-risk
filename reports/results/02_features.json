@@ -1,0 +1,477 @@
+{
+  "ablation": [
+    {
+      "model": "logistic_regression",
+      "config": "raw features only",
+      "roc_auc": 0.7718042704151387,
+      "roc_auc_sd": 0.01008512060293797,
+      "pr_auc": 0.45692333808467395,
+      "brier": 0.19494060541724192,
+      "delta_auc_vs_raw": 0.0
+    },
+    {
+      "model": "logistic_regression",
+      "config": "+ BalanceToSalaryRatio",
+      "roc_auc": 0.7718754943434624,
+      "roc_auc_sd": 0.009917003926489252,
+      "pr_auc": 0.4574372649182824,
+      "brier": 0.19483064547371926,
+      "delta_auc_vs_raw": 7.122392832370483e-05
+    },
+    {
+      "model": "logistic_regression",
+      "config": "+ ProductDensity",
+      "roc_auc": 0.7715634302672638,
+      "roc_auc_sd": 0.010159519017906906,
+      "pr_auc": 0.45678078652469833,
+      "brier": 0.1949862566422021,
+      "delta_auc_vs_raw": -0.00024084014787484342
+    },
+    {
+      "model": "logistic_regression",
+      "config": "+ EngagementProduct",
+      "roc_auc": 0.7716483150325464,
+      "roc_auc_sd": 0.010347362928161902,
+      "pr_auc": 0.45752651069764383,
+      "brier": 0.19485962530725476,
+      "delta_auc_vs_raw": -0.0001559553825922766
+    },
+    {
+      "model": "logistic_regression",
+      "config": "+ AgeTenure",
+      "roc_auc": 0.771455304370166,
+      "roc_auc_sd": 0.010097908135248367,
+      "pr_auc": 0.45712738905789607,
+      "brier": 0.1951051287934261,
+      "delta_auc_vs_raw": -0.00034896604497269834
+    },
+    {
+      "model": "logistic_regression",
+      "config": "+ IsZeroBalance",
+      "roc_auc": 0.7706198523519329,
+      "roc_auc_sd": 0.009824629960238826,
+      "pr_auc": 0.45639650392654174,
+      "brier": 0.19515330440389284,
+      "delta_auc_vs_raw": -0.0011844180632057943
+    },
+    {
+      "model": "logistic_regression",
+      "config": "+ ThreePlusProducts",
+      "roc_auc": 0.8330837141715437,
+      "roc_auc_sd": 0.01042254984512015,
+      "pr_auc": 0.6156919682836974,
+      "brier": 0.16395442624549622,
+      "delta_auc_vs_raw": 0.06127944375640504
+    },
+    {
+      "model": "logistic_regression",
+      "config": "+ InactiveAge",
+      "roc_auc": 0.7820580806777324,
+      "roc_auc_sd": 0.007423816772024414,
+      "pr_auc": 0.537890897817563,
+      "brier": 0.18505539293192289,
+      "delta_auc_vs_raw": 0.010253810262593754
+    },
+    {
+      "model": "logistic_regression",
+      "config": "all engineered",
+      "roc_auc": 0.8403676629931851,
+      "roc_auc_sd": 0.008923070370753242,
+      "pr_auc": 0.6508943999047068,
+      "brier": 0.15626266977173148,
+      "delta_auc_vs_raw": 0.06856339257804644
+    },
+    {
+      "model": "logistic_regression",
+      "config": "all minus BalanceToSalaryRatio",
+      "roc_auc": 0.8402716318535441,
+      "roc_auc_sd": 0.009022099978389386,
+      "pr_auc": 0.6504188129487378,
+      "brier": 0.1563898946807534,
+      "delta_auc_vs_raw": 0.06846736143840548
+    },
+    {
+      "model": "logistic_regression",
+      "config": "all minus ProductDensity",
+      "roc_auc": 0.84018160249729,
+      "roc_auc_sd": 0.00927824377133207,
+      "pr_auc": 0.6513477420775498,
+      "brier": 0.1562724184496888,
+      "delta_auc_vs_raw": 0.06837733208215135
+    },
+    {
+      "model": "logistic_regression",
+      "config": "all minus EngagementProduct",
+      "roc_auc": 0.8403777433288602,
+      "roc_auc_sd": 0.00886596847710765,
+      "pr_auc": 0.6514090854627546,
+      "brier": 0.15632077251414117,
+      "delta_auc_vs_raw": 0.06857347291372151
+    },
+    {
+      "model": "logistic_regression",
+      "config": "all minus AgeTenure",
+      "roc_auc": 0.8406701628176382,
+      "roc_auc_sd": 0.00868776824101198,
+      "pr_auc": 0.6512068253429876,
+      "brier": 0.1561664475634017,
+      "delta_auc_vs_raw": 0.06886589240249952
+    },
+    {
+      "model": "logistic_regression",
+      "config": "all minus IsZeroBalance",
+      "roc_auc": 0.8406602726796724,
+      "roc_auc_sd": 0.008822808719655302,
+      "pr_auc": 0.6511968522267132,
+      "brier": 0.15632927730973523,
+      "delta_auc_vs_raw": 0.0688560022645337
+    },
+    {
+      "model": "logistic_regression",
+      "config": "all minus ThreePlusProducts",
+      "roc_auc": 0.7806857229749387,
+      "roc_auc_sd": 0.007917323716851736,
+      "pr_auc": 0.5371619048408799,
+      "brier": 0.18535130307058084,
+      "delta_auc_vs_raw": 0.008881452559799996
+    },
+    {
+      "model": "logistic_regression",
+      "config": "all minus InactiveAge",
+      "roc_auc": 0.832723612379216,
+      "roc_auc_sd": 0.010342851289453035,
+      "pr_auc": 0.6149898489656528,
+      "brier": 0.16396209366569842,
+      "delta_auc_vs_raw": 0.060919341964077334
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "raw features only",
+      "roc_auc": 0.8576559925258014,
+      "roc_auc_sd": 0.006188184006937686,
+      "pr_auc": 0.6883587487987992,
+      "brier": 0.13763714092050514,
+      "delta_auc_vs_raw": 0.0
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "+ BalanceToSalaryRatio",
+      "roc_auc": 0.8586694677859651,
+      "roc_auc_sd": 0.007298192134296834,
+      "pr_auc": 0.6921816084465483,
+      "brier": 0.13661543905899662,
+      "delta_auc_vs_raw": 0.0010134752601637098
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "+ ProductDensity",
+      "roc_auc": 0.8578272245335791,
+      "roc_auc_sd": 0.0063242773338949895,
+      "pr_auc": 0.6871076000126953,
+      "brier": 0.13744649728166763,
+      "delta_auc_vs_raw": 0.00017123200777768854
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "+ EngagementProduct",
+      "roc_auc": 0.8586270019542912,
+      "roc_auc_sd": 0.0055130073975796345,
+      "pr_auc": 0.6885287449446895,
+      "brier": 0.13748536295568067,
+      "delta_auc_vs_raw": 0.0009710094284898219
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "+ AgeTenure",
+      "roc_auc": 0.8553554275342037,
+      "roc_auc_sd": 0.0053427485852471,
+      "pr_auc": 0.6836558325162883,
+      "brier": 0.1383225079057429,
+      "delta_auc_vs_raw": -0.002300564991597698
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "+ IsZeroBalance",
+      "roc_auc": 0.8576559925258014,
+      "roc_auc_sd": 0.006188184006937686,
+      "pr_auc": 0.6883587487987992,
+      "brier": 0.13763714092050514,
+      "delta_auc_vs_raw": 0.0
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "+ ThreePlusProducts",
+      "roc_auc": 0.8576559925258014,
+      "roc_auc_sd": 0.006188184006937686,
+      "pr_auc": 0.6883587487987992,
+      "brier": 0.13763714092050514,
+      "delta_auc_vs_raw": 0.0
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "+ InactiveAge",
+      "roc_auc": 0.8571704158539177,
+      "roc_auc_sd": 0.004309034698126246,
+      "pr_auc": 0.6871062472621816,
+      "brier": 0.1373585724646945,
+      "delta_auc_vs_raw": -0.0004855766718836474
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "all engineered",
+      "roc_auc": 0.8560485070485724,
+      "roc_auc_sd": 0.007185117498278871,
+      "pr_auc": 0.6852998381247304,
+      "brier": 0.1375540397237816,
+      "delta_auc_vs_raw": -0.0016074854772289981
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "all minus BalanceToSalaryRatio",
+      "roc_auc": 0.855767729379709,
+      "roc_auc_sd": 0.005696970487390045,
+      "pr_auc": 0.6829652039355268,
+      "brier": 0.13810907314697635,
+      "delta_auc_vs_raw": -0.0018882631460923616
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "all minus ProductDensity",
+      "roc_auc": 0.857324898542716,
+      "roc_auc_sd": 0.0077400458634169535,
+      "pr_auc": 0.6878329830288987,
+      "brier": 0.1369964500915616,
+      "delta_auc_vs_raw": -0.0003310939830853954
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "all minus EngagementProduct",
+      "roc_auc": 0.8567601472839641,
+      "roc_auc_sd": 0.0071768443222268805,
+      "pr_auc": 0.6868705703702835,
+      "brier": 0.1371891701523286,
+      "delta_auc_vs_raw": -0.0008958452418372786
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "all minus AgeTenure",
+      "roc_auc": 0.8591696330395322,
+      "roc_auc_sd": 0.006443857884439367,
+      "pr_auc": 0.6882319017266527,
+      "brier": 0.13690681955171802,
+      "delta_auc_vs_raw": 0.0015136405137308184
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "all minus IsZeroBalance",
+      "roc_auc": 0.8560485070485724,
+      "roc_auc_sd": 0.007185117498278871,
+      "pr_auc": 0.6852998381247304,
+      "brier": 0.1375540397237816,
+      "delta_auc_vs_raw": -0.0016074854772289981
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "all minus ThreePlusProducts",
+      "roc_auc": 0.8560485070485724,
+      "roc_auc_sd": 0.007185117498278871,
+      "pr_auc": 0.6852998381247304,
+      "brier": 0.1375540397237816,
+      "delta_auc_vs_raw": -0.0016074854772289981
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "config": "all minus InactiveAge",
+      "roc_auc": 0.8563552493633309,
+      "roc_auc_sd": 0.006791189830894792,
+      "pr_auc": 0.6871542920769154,
+      "brier": 0.13734542646201295,
+      "delta_auc_vs_raw": -0.0013007431624705301
+    }
+  ],
+  "kept_features": [
+    "ThreePlusProducts",
+    "InactiveAge"
+  ],
+  "dropped_features": [
+    "BalanceToSalaryRatio",
+    "ProductDensity",
+    "EngagementProduct",
+    "AgeTenure",
+    "IsZeroBalance"
+  ],
+  "imbalance": [
+    {
+      "model": "logistic_regression",
+      "strategy": "none",
+      "roc_auc": 0.8398929660699905,
+      "pr_auc": 0.6515928689453396,
+      "brier": 0.11029586656868512,
+      "ece": 0.007099231059432698,
+      "mean_predicted": 0.20371965384464438,
+      "actual_rate": 0.2035
+    },
+    {
+      "model": "logistic_regression",
+      "strategy": "class_weight",
+      "roc_auc": 0.8402194353230135,
+      "pr_auc": 0.6497833032146904,
+      "brier": 0.15642594555587458,
+      "ece": 0.19179133812739602,
+      "mean_predicted": 0.395291338127396,
+      "actual_rate": 0.2035
+    },
+    {
+      "model": "logistic_regression",
+      "strategy": "smote",
+      "roc_auc": 0.8395776361878058,
+      "pr_auc": 0.6492474110421657,
+      "brier": 0.15463308477080553,
+      "ece": 0.18253203135089632,
+      "mean_predicted": 0.38603203135089625,
+      "actual_rate": 0.2035
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "strategy": "none",
+      "roc_auc": 0.8588936479708609,
+      "pr_auc": 0.6855573876693232,
+      "brier": 0.10457778602686017,
+      "ece": 0.00966034790840377,
+      "mean_predicted": 0.20226919658880038,
+      "actual_rate": 0.2035
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "strategy": "class_weight",
+      "roc_auc": 0.856959510443503,
+      "pr_auc": 0.684147685312912,
+      "brier": 0.13735857246469446,
+      "ece": 0.15155300755031723,
+      "mean_predicted": 0.35505300755031727,
+      "actual_rate": 0.2035
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "strategy": "smote",
+      "roc_auc": 0.8609489475779495,
+      "pr_auc": 0.6895986222185441,
+      "brier": 0.10458050055735289,
+      "ece": 0.019537269740375594,
+      "mean_predicted": 0.22014694029779483,
+      "actual_rate": 0.2035
+    },
+    {
+      "model": "xgboost",
+      "strategy": "none",
+      "roc_auc": 0.8604985742462203,
+      "pr_auc": 0.6892900621804054,
+      "brier": 0.10382688045501709,
+      "ece": 0.005363498896360402,
+      "mean_predicted": 0.20287801325321198,
+      "actual_rate": 0.2035
+    },
+    {
+      "model": "xgboost",
+      "strategy": "class_weight",
+      "roc_auc": 0.8606565819371845,
+      "pr_auc": 0.6913574328631678,
+      "brier": 0.1349325180053711,
+      "ece": 0.1496042143702507,
+      "mean_predicted": 0.35310420393943787,
+      "actual_rate": 0.2035
+    },
+    {
+      "model": "xgboost",
+      "strategy": "smote",
+      "roc_auc": 0.8618150765043421,
+      "pr_auc": 0.693648148329446,
+      "brier": 0.10391493886709213,
+      "ece": 0.02034265351543824,
+      "mean_predicted": 0.22177402675151825,
+      "actual_rate": 0.2035
+    }
+  ],
+  "logistic_odds_ratios": [
+    {
+      "feature": "NumOfProducts",
+      "coef_per_1sd": -0.8392385817306672,
+      "odds_ratio_per_1sd": 0.4320393608842176
+    },
+    {
+      "feature": "Gender_Male",
+      "coef_per_1sd": -0.5277715159344729,
+      "odds_ratio_per_1sd": 0.5899181291081613
+    },
+    {
+      "feature": "CreditScore",
+      "coef_per_1sd": -0.10279843067978364,
+      "odds_ratio_per_1sd": 0.9023088329303369
+    },
+    {
+      "feature": "Tenure",
+      "coef_per_1sd": -0.09101152464474263,
+      "odds_ratio_per_1sd": 0.9130071887551361
+    },
+    {
+      "feature": "HasCrCard",
+      "coef_per_1sd": -0.06553804190730049,
+      "odds_ratio_per_1sd": 0.9365634174232216
+    },
+    {
+      "feature": "Balance",
+      "coef_per_1sd": -0.03629445372926094,
+      "odds_ratio_per_1sd": 0.9643562933658103
+    },
+    {
+      "feature": "Geography_Spain",
+      "coef_per_1sd": 0.032407196553073905,
+      "odds_ratio_per_1sd": 1.0329380284862515
+    },
+    {
+      "feature": "EstimatedSalary",
+      "coef_per_1sd": 0.050812054285939816,
+      "odds_ratio_per_1sd": 1.0521251322903515
+    },
+    {
+      "feature": "Age",
+      "coef_per_1sd": 0.40696726793255694,
+      "odds_ratio_per_1sd": 1.5022549329474106
+    },
+    {
+      "feature": "Geography_Germany",
+      "coef_per_1sd": 0.87685620830419,
+      "odds_ratio_per_1sd": 2.4033322414402267
+    },
+    {
+      "feature": "ThreePlusProducts",
+      "coef_per_1sd": 1.0982810957388733,
+      "odds_ratio_per_1sd": 2.9990065857272628
+    },
+    {
+      "feature": "IsActiveMember",
+      "coef_per_1sd": 1.4214412753272796,
+      "odds_ratio_per_1sd": 4.143087468900566
+    },
+    {
+      "feature": "InactiveAge",
+      "coef_per_1sd": 1.9015079478923402,
+      "odds_ratio_per_1sd": 6.69598402808484
+    }
+  ],
+  "logistic_batch1": {
+    "roc_auc": 0.8522897712965699,
+    "pr_auc": 0.6771025909779175,
+    "brier": 0.10361518648716837,
+    "log_loss": 0.34973261808018236,
+    "ece": 0.026392249914810227,
+    "accuracy": 0.868,
+    "precision": 0.7967032967032966,
+    "recall": 0.4738562091503268,
+    "f1": 0.5942622950819673,
+    "precision_at_10pct": 0.8333333333333334,
+    "lift_at_10pct": 4.0849673202614385,
+    "flag_rate": 0.12133333333333333,
+    "threshold": 0.5
+  }
+}

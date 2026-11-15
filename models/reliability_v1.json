@@ -1,0 +1,45 @@
+{
+  "artifact": "reliability_v1",
+  "fitted_on": "batch1_validation (1,500 rows)",
+  "fit_date": "2026-11-15",
+  "champion_bundle_sha256_16": "5f931a5d26423a11",
+  "split_sha256_16": "7bfc9ee2b032be4c",
+  "seed": 42,
+  "levels": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "conformal_q": {
+    "0.80": {
+      "France": 0.24328326687957139,
+      "Germany": 0.4883115355988275,
+      "Spain": 0.29629032264272903,
+      "__all__": 0.3192036955674398
+    },
+    "0.90": {
+      "France": 0.5403803911769004,
+      "Germany": 0.6750708005705052,
+      "Spain": 0.5895274131371699,
+      "__all__": 0.5942917269269641
+    },
+    "0.95": {
+      "France": 0.7752480461934069,
+      "Germany": 0.7785275051376305,
+      "Spain": 0.797307616233207,
+      "__all__": 0.7683340627187848
+    }
+  },
+  "wide_band_threshold": 0.11819490300365809,
+  "tied_models": [
+    "ebm",
+    "hist_gradient_boosting",
+    "xgboost",
+    "random_forest"
+  ],
+  "validation_flag_check": {
+    "flagged_share": 0.14,
+    "error_rate_flagged": 0.35714285714285715,
+    "error_rate_not_flagged": 0.1062015503875969
+  }
+}

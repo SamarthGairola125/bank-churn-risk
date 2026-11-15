@@ -1,0 +1,33 @@
+{
+  "fitted_on": "batch1_validation",
+  "levels": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "wide_band_threshold": 0.11819490300365809,
+  "validation_flag_check": {
+    "flagged_share": 0.14,
+    "error_rate_flagged": 0.35714285714285715,
+    "error_rate_not_flagged": 0.1062015503875969
+  },
+  "test_coverage_reporting_only": {
+    "0.80": {
+      "coverage": 0.8013333333333333,
+      "uncertain_share": 0.0
+    },
+    "0.90": {
+      "coverage": 0.8966666666666666,
+      "uncertain_share": 0.078
+    },
+    "0.95": {
+      "coverage": 0.9413333333333334,
+      "uncertain_share": 0.228
+    }
+  },
+  "validation_band_width_quantiles": {
+    "0.5": 0.0385,
+    "0.9": 0.1182,
+    "0.99": 0.2337
+  }
+}

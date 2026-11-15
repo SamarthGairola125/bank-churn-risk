@@ -1,0 +1,177 @@
+{
+  "performance": {
+    "validation (Batch 1)": {
+      "roc_auc": 0.8765943004784269,
+      "pr_auc": 0.7487604389203588,
+      "brier": 0.09387658439319475,
+      "ece": 0.03084590354766979,
+      "precision": 0.6398809523809523,
+      "recall": 0.7026143790849673,
+      "f1": 0.6697819314641744,
+      "flag_rate": 0.224
+    },
+    "test (Batch 2)": {
+      "roc_auc": 0.870137725665364,
+      "pr_auc": 0.7000694095241478,
+      "brier": 0.10224845304267498,
+      "ece": 0.014881156811266887,
+      "precision": 0.61198738170347,
+      "recall": 0.6339869281045751,
+      "f1": 0.622792937399679,
+      "flag_rate": 0.21133333333333335
+    },
+    "monitoring (Batch 3)": {
+      "roc_auc": 0.8581879988176175,
+      "pr_auc": 0.7029084368482997,
+      "brier": 0.10282325756009848,
+      "ece": 0.022491340935541282,
+      "precision": 0.638095238095238,
+      "recall": 0.6568627450980392,
+      "f1": 0.6473429951690821,
+      "flag_rate": 0.21
+    }
+  },
+  "drift_batch3": [
+    {
+      "feature": "CreditScore",
+      "type": "numeric",
+      "psi": 0.011453072959139686,
+      "status": "stable",
+      "test": "KS",
+      "statistic": 0.02983333333333338,
+      "p_value": 0.4246285224628074
+    },
+    {
+      "feature": "Age",
+      "type": "numeric",
+      "psi": 0.010820457850942586,
+      "status": "stable",
+      "test": "KS",
+      "statistic": 0.031166666666666676,
+      "p_value": 0.37038371156602407
+    },
+    {
+      "feature": "Tenure",
+      "type": "numeric",
+      "psi": 0.016329942094230027,
+      "status": "stable",
+      "test": "KS",
+      "statistic": 0.018166666666666664,
+      "p_value": 0.9363556734633454
+    },
+    {
+      "feature": "Balance",
+      "type": "numeric",
+      "psi": 0.003167047929245645,
+      "status": "stable",
+      "test": "KS",
+      "statistic": 0.02150000000000002,
+      "p_value": 0.8171999884867793
+    },
+    {
+      "feature": "NumOfProducts",
+      "type": "numeric",
+      "psi": 0.0013810059303337359,
+      "status": "stable",
+      "test": "KS",
+      "statistic": 0.003666666666666707,
+      "p_value": 1.0
+    },
+    {
+      "feature": "HasCrCard",
+      "type": "numeric",
+      "psi": 0.0003675886201654786,
+      "status": "stable",
+      "test": "KS",
+      "statistic": 0.008666666666666656,
+      "p_value": 0.9999999187848112
+    },
+    {
+      "feature": "IsActiveMember",
+      "type": "numeric",
+      "psi": 0.00010694278843365455,
+      "status": "stable",
+      "test": "KS",
+      "statistic": 0.005166666666666653,
+      "p_value": 1.0
+    },
+    {
+      "feature": "EstimatedSalary",
+      "type": "numeric",
+      "psi": 0.00490761868083858,
+      "status": "stable",
+      "test": "KS",
+      "statistic": 0.026000000000000023,
+      "p_value": 0.6016734911771304
+    },
+    {
+      "feature": "Geography",
+      "type": "categorical",
+      "psi": 7.70947558892985e-06,
+      "status": "stable",
+      "test": "chi-square",
+      "statistic": 0.006614182249896945,
+      "p_value": 0.9966983712776923
+    },
+    {
+      "feature": "Gender",
+      "type": "categorical",
+      "psi": 1.7925133082057477e-06,
+      "status": "stable",
+      "test": "chi-square",
+      "statistic": 2.4008966786577167e-05,
+      "p_value": 0.9960904654178805
+    },
+    {
+      "feature": "predicted_probability",
+      "type": "score",
+      "psi": 0.009462446643819318,
+      "status": "stable",
+      "test": "KS",
+      "statistic": 0.023500000000000076,
+      "p_value": 0.7245437261438972
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "no_change (Batch 3 as is)",
+      "max_feature_psi": 0.016329942094230027,
+      "prediction_psi": 0.009462446643819318,
+      "mean_predicted_churn": 0.1956588753969491,
+      "features_flagged (PSI>=0.10)": "none",
+      "ks_significant (p<0.01)": "none"
+    },
+    {
+      "scenario": "population ages 5 years",
+      "max_feature_psi": 0.2784091239663534,
+      "prediction_psi": 0.08470585293836437,
+      "mean_predicted_churn": 0.2516879272791187,
+      "features_flagged (PSI>=0.10)": "Age",
+      "ks_significant (p<0.01)": "Age, predicted_probability"
+    },
+    {
+      "scenario": "expansion: more German customers",
+      "max_feature_psi": 0.22593501735535348,
+      "prediction_psi": 0.026713538071852845,
+      "mean_predicted_churn": 0.21205568024726126,
+      "features_flagged (PSI>=0.10)": "Geography",
+      "ks_significant (p<0.01)": "Balance, Geography, predicted_probability"
+    },
+    {
+      "scenario": "engagement drop: 25% of actives go inactive",
+      "max_feature_psi": 0.07304727886768148,
+      "prediction_psi": 0.014232338447533608,
+      "mean_predicted_churn": 0.21249672842533934,
+      "features_flagged (PSI>=0.10)": "none",
+      "ks_significant (p<0.01)": "IsActiveMember"
+    },
+    {
+      "scenario": "balances fall 20%",
+      "max_feature_psi": 0.5413642717909474,
+      "prediction_psi": 0.00970102895970916,
+      "mean_predicted_churn": 0.19195968872193636,
+      "features_flagged (PSI>=0.10)": "Balance",
+      "ks_significant (p<0.01)": "Balance"
+    }
+  ]
+}
