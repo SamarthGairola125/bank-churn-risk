@@ -1,6 +1,6 @@
 # Churn Risk Intelligence: Predictive Modelling and Risk Scoring for Bank Customer Churn
 
-**Live app:** `https://<your-app>.streamlit.app` · **3D web experience:** `https://<your-site>` · **Research paper:** [`reports/research_paper.pdf`](reports/research_paper.pdf) · **Executive summary:** [`reports/executive_summary.pdf`](reports/executive_summary.pdf)
+**Research paper:** [`reports/research_paper.pdf`](reports/research_paper.pdf) · **Executive summary:** [`reports/executive_summary.pdf`](reports/executive_summary.pdf)
 
 A churn risk-scoring and retention decision-support system for 10,000 European retail-bank customers (France, Germany, Spain; 2025 snapshot; 20.4% churn). Built for the Unified Mentor data science internship (client brief: European Central Bank).
 
